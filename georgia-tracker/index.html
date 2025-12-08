@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-US">
+    <head>
+        <meta charset="utf-8">
+        <title>GunnAnderLand</title>
+        <link rel="icon" href="../favicon.png">
+        <link href="../style.css" rel="stylesheet">
+        <script src="./georgia-tracker.js" defer></script>
+    </head>
+    <body>
+
+        <!--# include file="/header.html" -->
+
+        <main>
+            <h2>Georgia Seizure Tracker</h2>
+            <p>View and update seizure occurrences for Georgia</p>
+            <img src="../dogs/georgiaInRepose.jpg" alt="Georgia looking weird before walk" style="max-width: 300px;">
+            <form id="seizureForm">
+                <label for="severity">Severity (1-10):</label>
+                <input type="number" id="severity" name="severity" min="1" max="10" required>
+                <br><br>
+                <label for="duration">Duration (seconds):</label>
+                <input type="number" id="duration" name="duration" min="1" required>
+                <br><br>
+                <label for="food">Current dog food:</label>
+                <select id="food" name="food">
+                    <option value="Purina">Purina</option>
+                    <option value="Taste of the Wild">Taste of the Wild</option>
+                    <option value="Costco">Costco</option>
+                    <option value="Other">Other</option>
+                </select>
+                <label for="notes">Additional Notes:</label>
+                <br>
+                <textarea id="notes" name="notes" rows="4" cols="50"></textarea>
+                <br><br>
+                <input type="submit" value="Add Seizure">
+            </form>
+
+        </main>
+
+        <!--# include file="../footer.html" -->
+
+    </body>
+</html>
