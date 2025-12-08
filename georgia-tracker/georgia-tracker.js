@@ -14,8 +14,10 @@ document.getElementById('seizureForm').addEventListener('submit', async function
         food: food,
         notes: notes
     };
+    console.log('Submitting seizure:', seizure);
 
-    await fetch('/api/georgia', {
+    // await fetch('/api/georgia', {
+    await fetch('http://localhost:3000/georgia', {
         method: 'POST',
         headers: {'Content-Type': 'application/json'},
         body: JSON.stringify(seizure)

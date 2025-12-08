@@ -5,7 +5,7 @@
         <title>GunnAnderLand</title>
         <link rel="icon" href="../favicon.png">
         <link href="../style.css" rel="stylesheet">
-        <script src="./georgia-tracker.js" defer></script>
+        <script src="georgia-tracker.js" defer></script>
     </head>
     <body>
 
@@ -19,7 +19,7 @@
                 <label for="severity">Severity (1-10):</label>
                 <input type="number" id="severity" name="severity" min="1" max="10" required>
                 <br><br>
-                <label for="duration">Duration (seconds):</label>
+                <label for="duration">Duration (minutes):</label>
                 <input type="number" id="duration" name="duration" min="1" required>
                 <br><br>
                 <label for="food">Current dog food:</label>
@@ -29,6 +29,7 @@
                     <option value="Costco">Costco</option>
                     <option value="Other">Other</option>
                 </select>
+                <br><br>
                 <label for="notes">Additional Notes:</label>
                 <br>
                 <textarea id="notes" name="notes" rows="4" cols="50"></textarea>
@@ -38,7 +39,8 @@
 
         </main>
 
-        <!--# include file="../footer.html" -->
+        <!--# include file="/footer.html" -->
 
     </body>
+
 </html>
