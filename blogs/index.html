@@ -32,4 +32,13 @@
         <!--# include file="/footer.html" -->
 
     </body>
+    <script>
+     let currentRotation = 0;
+     const profile = document.querySelector("img");
+     function setRotation() {
+         currentRotation += 0.001;
+         profile.style.rotate = `${currentRotation}turn`;
+     }
+     profile.addEventListener("click", setRotation);
+    </script>
 </html>
